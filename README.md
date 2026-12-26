@@ -187,3 +187,7 @@ Frontend:
 cd frontend
 npm run build
 ```
+
+## License
+
+[MIT](LICENSE)
